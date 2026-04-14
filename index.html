@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <title>Registro de Estudiantes</title>
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <h1>Calculo de Promedio</h1>
+
+            <div class="formulario">
+
+                <div class="campo">
+                    <label for="txtNombre">Nombre del Estudiante: </label>
+                    <input type="text" id="txtNombre" placeholder="Ingrese el nombre del estudiante">
+                </div>
+
+                <div class="campo">
+                    <label for="txtNota1">Nota del Primer Parcial : </label>
+                    <input type="number" id="txtNota1" placeholder="Ingrese la nota del primer parcial">
+                </div>
+
+                <div class="campo">
+                    <label for="txtNota2">Nota del Segundo Parcial : </label>
+                    <input type="number" id="txtNota2" placeholder="Ingrese la nota del segundo parcial">
+                </div>
+
+                <div class="campo">
+                    <label for="txtNota3">Nota del Tercer Parcial : </label>
+                    <input type="number" id="txtNota3" placeholder="Ingrese la nota del tercer parcial">
+                </div>
+
+                <div class="campo boton">
+                    <button id="btnAgregar">Agregar Estudiante</button>
+                </div>
+
+            </div>
+
+            <p id="mensaje" class="mensaje"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Lista de Estudiantes</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Nombre</th>
+                        <th>Nota 1</th>
+                        <th>Nota 2</th>
+                        <th>Nota 3</th>
+                        <th>Promedio</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody id="detalleEstudiante"></tbody>
+            </table>
+
+        </div>
+
+        <div class="card resumen">
+
+            <p><strong>Total: </strong> <span id="lblTotal">0</span></p>
+            <p><strong>Promedio general del grupo: </strong> <span id="lblPromedioG">0</span></p>
+            <p><strong>Estudiante con mayor promedio: </strong> <span id="lblMayor">0</span></p>
+            <p><strong>Estudiante con menor promedio: </strong> <span id="lblMenor">0</span></p>
+            <p><strong>Cantidad de estudiantes aprobados: </strong> <span id="lblAprobados">0</span></p>
+            <p><strong>Cantidad de estudiantes reprobados: </strong> <span id="lblReprobados">0</span></p>
+            
+        </div>
+
+        <script src="renderer.js"></script>
+    </body>
+
+</html>
